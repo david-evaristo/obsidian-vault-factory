@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "2.0",
+  "title": "Minimal Obsidian Vault Schema",
+  "description": "Minimal non-opinionated Schema v2.0 preset validating base frontmatter, secrets, and wikilinks.",
+  "ignored_dirs": [
+    "Templates"
+  ],
+  "ignored_files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "README.md"
+  ],
+  "layout": {
+    "daily_path": "Daily/{year}/{month}/{date}.md",
+    "weekly_path": "Reviews/Weekly/{week}.md",
+    "monthly_path": "Reviews/Monthly/{month}.md",
+    "templates_dir": "Templates",
+    "daily_template": "Templates/TPL-Daily.md"
+  },
+  "daily": {
+    "title_template": "Daily — {date}",
+    "default_up": "[[Home]]",
+    "default_tags": [
+      "daily"
+    ],
+    "sections": {
+      "focus": "Focus",
+      "logs": "Project & Session Log",
+      "decisions": "Decisions & Pivots",
+      "machine": "Machine & Backups",
+      "pending": "Carry-Over"
+    },
+    "placeholders": [
+      "-",
+      "- [ ]"
+    ]
+  },
+  "reviews": {
+    "weekly": {
+      "title_template": "Weekly Review — {week}",
+      "default_up": "[[INDEX-Reviews]]",
+      "default_tags": [
+        "review/weekly"
+      ],
+      "summary_template": "Week {week} ({date_start} to {date_end}): {daily_count} daily note(s) and {project_count} project(s) recorded.",
+      "sections": {
+        "executive": "Executive Summary",
+        "deliveries": "Deliveries by Project",
+        "decisions": "Key Decisions",
+        "next_steps": "Next Week Actions"
+      },
+      "labels": {
+        "period": "Period",
+        "dailies": "Consolidated dailies",
+        "none": "none",
+        "commits_heading": "### Commits in period",
+        "no_projects": "No projects recorded.",
+        "no_decisions": "No decisions recorded.",
+        "next_steps_todo": "Review open action items from this week's daily notes."
+      }
+    },
+    "monthly": {
+      "title_template": "Monthly Review — {month}",
+      "default_up": "[[INDEX-Reviews]]",
+      "default_tags": [
+        "review/monthly"
+      ],
+      "summary_template": "Month {month}: {daily_count} daily note(s) and {project_count} project(s) recorded.",
+      "sections": {
+        "executive": "Executive Summary",
+        "milestones": "Milestones by Project",
+        "decisions": "Decisions & Lessons",
+        "next_focus": "Next Month Focus"
+      },
+      "labels": {
+        "period": "Period",
+        "dailies": "Consolidated dailies",
+        "none": "none",
+        "commits_heading": "### Commits in month",
+        "no_projects": "No projects recorded.",
+        "no_decisions": "No decisions recorded.",
+        "next_focus_todo": "Consolidate priorities for the next cycle."
+      }
+    }
+  },
+  "discovery": {
+    "project_subdirs": [],
+    "vault_names": []
+  },
+  "canonical_field_order": [
+    "type",
+    "title",
+    "status",
+    "category",
+    "up",
+    "date",
+    "summary",
+    "highlights",
+    "projects",
+    "related",
+    "aliases",
+    "tags",
+    "created",
+    "updated",
+    "permalink"
+  ],
+  "$defs": {
+    "base": {
+      "required": [
+        "title",
+        "tags"
+      ],
+      "optional": [
+        "type",
+        "status",
+        "category",
+        "up",
+        "summary",
+        "highlights",
+        "related",
+        "projects",
+        "permalink",
+        "aliases",
+        "created",
+        "updated"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "up": {
+          "type": "string",
+          "pattern": "^\\[\\[[^\\]]+\\]\\]$"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "created": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\[\\[[^\\]]+\\]\\]$"
+          }
+        },
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\[\\[[^\\]]+\\]\\]$"
+          }
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "schemas": {}
+}

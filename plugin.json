@@ -1,0 +1,7 @@
+{
+  "name": "obsidian-vault-factory",
+  "displayName": "Obsidian Vault Factory",
+  "version": "0.1.0",
+  "description": "Schema-driven CLI and multi-skill agent plugin for safe, validated Obsidian vault automation, compliance fixing, wikilink graph auditing, and daily/weekly/monthly summaries.",
+  "logo": "assets/logo.svg"
+}
