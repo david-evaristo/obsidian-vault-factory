@@ -8,8 +8,9 @@
   <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white" />
   <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-green" />
   <img alt="Ruff" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json" />
-  <img alt="PyPI" src="https://img.shields.io/badge/pypi-obsidian--vault--factory-blue?logo=pypi&logoColor=white" />
-  <img alt="Release" src="https://img.shields.io/badge/release-v0.1.0-7C3AED" />
+  <a href="https://github.com/david-evaristo/obsidian-vault-factory/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/david-evaristo/obsidian-vault-factory/actions/workflows/ci.yml/badge.svg" /></a>
+  <a href="https://pypi.org/project/obsidian-vault-factory/"><img alt="PyPI" src="https://img.shields.io/pypi/v/obsidian-vault-factory?logo=pypi&logoColor=white" /></a>
+  <a href="https://github.com/david-evaristo/obsidian-vault-factory/releases"><img alt="Release" src="https://img.shields.io/github/v/release/david-evaristo/obsidian-vault-factory?color=7C3AED" /></a>
 </p>
 
 <p align="center">
@@ -83,7 +84,7 @@ obsidian-vault-factory init --preset default --vault /path/to/your-vault
 ```
 
 <details>
-<summary><strong>Local / editable installation (before public PyPI release)</strong></summary>
+<summary><strong>Local / editable installation (for development)</strong></summary>
 
 ```bash
 uv tool install -e .
