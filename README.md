@@ -94,10 +94,18 @@ obsidian-vault-factory --version
 </details>
 
 <details>
-<summary><strong>Install the Antigravity / agent plugin</strong></summary>
+<summary><strong>Install the plugin / cross-agent skills (Antigravity, Claude Code, Cursor, Codex)</strong></summary>
+
+Full Antigravity plugin (4 skills + global rule):
 
 ```bash
 agy plugin install https://github.com/david-evaristo/obsidian-vault-factory
+```
+
+Cross-agent skills via [`skills.sh`](https://skills.sh) (Claude Code, Cursor, Codex, Antigravity, etc.):
+
+```bash
+npx skills add david-evaristo/obsidian-vault-factory
 ```
 
 Configure `OVF_VAULT_PATH` in your shell environment to enable the portable global rule in `rules/AGENTS.md`.
@@ -163,7 +171,7 @@ Legacy env fallbacks (`DEV_HUB_PATH`, `VAULT_PATH`, `PROJECTS_ROOT`, `OBSIDIAN_R
 
 ## Plugin & Skills
 
-The repository root doubles as a portable multi-skill plugin (`plugin.json` + `assets/logo.svg` + `rules/AGENTS.md` + `skills/`):
+The repository root doubles as a portable multi-skill plugin (`plugin.json` + `assets/logo.svg` + `rules/AGENTS.md` + `skills/`), installable as a full Antigravity plugin (`agy plugin install https://github.com/david-evaristo/obsidian-vault-factory`) or as cross-agent skills via `skills.sh` (`npx skills add david-evaristo/obsidian-vault-factory`):
 
 | Skill | Purpose |
 |---|---|

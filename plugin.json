@@ -1,7 +1,29 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "obsidian-vault-factory",
   "displayName": "Obsidian Vault Factory",
   "version": "0.1.0",
   "description": "Schema-driven CLI and multi-skill agent plugin for safe, validated Obsidian vault automation, compliance fixing, wikilink graph auditing, and daily/weekly/monthly summaries.",
-  "logo": "assets/logo.svg"
+  "author": {
+    "name": "David Evaristo",
+    "url": "https://github.com/david-evaristo"
+  },
+  "homepage": "https://github.com/david-evaristo/obsidian-vault-factory",
+  "repository": "https://github.com/david-evaristo/obsidian-vault-factory",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "keywords": [
+    "obsidian",
+    "markdown",
+    "vault",
+    "frontmatter",
+    "wikilinks",
+    "pkm"
+  ],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Initialize Schema v2.0 in my Obsidian vault and check all notes for compliance.",
+    "Scan my Obsidian vault for broken wikilinks, orphan notes, and missing backlinks.",
+    "Collect today's git activity across my projects and draft a weekly review."
+  ]
 }
